@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>88 Café - Infinity Taste</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <img src="BCO.ad207070-d9b1-4334-a240-aa01d7f14b89.png" alt="88 Café Logo" class="logo">
+  <h1>88 Café</h1>
+  <p>Infinity Taste • أفضل المشروبات والمعجنات</p>
+  <button class="mainBtn" onclick="showMenu()">عرض المنيو</button>
+</header>
+
+<section id="menu" class="menu">
+  <h2>📜 المنيو</h2>
+  <div class="section">
+    <h3>🥤 لاتية حار وبارد </h3>
+    <div class="item"><span class="name">كلاسيك</span> <span class="price">3500</span></div>
+    <div class="item"><span class="name">فانيلا</span> <span class="price">3500</span></div>
+    <div class="item"><span class="name">كراميل</span> <span class="price">3500</span></div>
+    <div class="item"><span class="name">بلو كراميل</span> <span class="price">3500</span></div>
+    <div class="item"><span class="name">بندق</span> <span class="price">3500</span></div>
+    <div class="item"><span class="name">كوكيز</span> <span class="price">3500</span></div>
+    <div class="item"><span class="name">سبانش لاتية</span> <span class="price">3500</span></div>
+    <div class="item"><span class="name">بستاشيو بارد</span> <span class="price">3500</span></div>
+  </div>
+  <div class="section">
+    <h3>🥤 أنرجي</h3>
+    <div class="item"><span class="name">كلاسك</span> <span class="price">2500</span></div>
+    <div class="item"><span class="name">رمان</span> <span class="price">2500</span></div>
+    <div class="item"><span class="name">استوائي</span> <span class="price">2500</span></div>
+  </div>
+  <div class="section">
+    <h3>توست</h3>
+    <div class="item"><span class="name">ببروني</span> <span class="price">2500</span></div>
+    <div class="item"><span class="name">نوتيلا</span> <span class="price">2500</span></div>
+    <div class="item"><span class="name">جبن </span> <span class="price">2500</span></div>
+    <div class="item"><span class="name">مدخن  </span> <span class="price">2500</span></div>
+
+  </div>
+
+
+  <!-- 🥤 سموذي -->
+  <div class="section">
+    <h3>🥤 سموذي (3500)</h3>
+    <div class="item"><span class="name">بلوبيري</span> <span class="price">3500</span></div>
+    <div class="item"><span class="name">بلو هاواي</span> <span class="price">3500</span></div>
+    <div class="item"><span class="name">فراولة</span> <span class="price">3500</span></div>
+    <div class="item"><span class="name">خوخ</span> <span class="price">3500</span></div>
+    <div class="item"><span class="name">مكس</span> <span class="price">3500</span></div>
+  </div>
+
+  <!-- ☕ المشروبات الساخنة -->
+  <div class="section">
+    <h3>☕ المشروبات الساخنة</h3>
+    <div class="item"><span class="name">اسبريسو</span> <span class="price">2000</span></div>
+    <div class="item"><span class="name">دبل اسبريسو</span> <span class="price">2500</span></div>
+    <div class="item"><span class="name">امريكانو</span> <span class="price">2500</span></div>
+    <div class="item"><span class="name">قهوة قزوان </span> <span class="price">2000</span></div>
+    <div class="item"><span class="name">قهوة تركية </span> <span class="price">2000</span></div>
+    <div class="item"><span class="name">كابتشينو</span> <span class="price">2500</span></div>
+    <div class="item"><span class="name">هوت لوتس</span> <span class="price">3000</span></div>
+    <div class="item"><span class="name">هوت شوكليت</span> <span class="price">3000</span></div>
+    <div class="item"><span class="name">هوت بستاشيو</span> <span class="price">3000</span></div>
+    <div class="item"><span class="name">شاي كرك</span> <span class="price">2500</span></div>
+    <div class="item"><span class="name">شاي عادي</span> <span class="price">1000</span></div>
+    <div class="item"><span class="name">موكا</span> <span class="price">3500</span></div>
+  </div>
+
+
+  <!-- 🥛 ميلك شيك -->
+  <div class="section">
+    <h3>🥛 ميلك شيك</h3>
+    <div class="item"><span class="name">فانيلا</span> <span class="price">4000</span></div>
+    <div class="item"><span class="name">كيندر</span> <span class="price">4000</span></div>
+    <div class="item"><span class="name">أوريو</span> <span class="price">4000</span></div>
+    <div class="item"><span class="name">بستاشيو</span> <span class="price">5000</span></div>
+    <div class="item"><span class="name">بلوبيري</span> <span class="price">4000</span></div>
+  </div>
+
+  <!-- 🍹 موهيتو -->
+  <div class="section">
+    <h3>🍹 موهيتو (3500)</h3>
+    <div class="item"><span class="name">فراولة</span> <span class="price">3500</span></div>
+    <div class="item"><span class="name">بلوبيري</span> <span class="price">3500</span></div>
+    <div class="item"><span class="name">خوخ</span> <span class="price">3500</span></div>
+    <div class="item"><span class="name">ليمون نعناع</span> <span class="price">3500</span></div>
+    <div class="item"><span class="name">استوائي</span> <span class="price">3500</span></div>
+    <div class="item"><span class="name">توت أحمر</span> <span class="price">3500</span></div>
+    <div class="item"><span class="name">بلو هاواي</span> <span class="price">3500</span></div>
+  </div>
+
+  <!-- 🥐 معجنات -->
+  <div class="section">
+    <h3>🥐 معجنات</h3>
+    <div class="item"><span class="name">كريب</span> <span class="price">4000</span></div>
+    <div class="item"><span class="name">كريب فواكه</span> <span class="price">6500</span></div>
+    <div class="item"><span class="name"> براوني سبشل </span> <span class="price">7500</span></div>
+    <div class="item"><span class="name">كريب لوتس</span> <span class="price">5000</span></div>
+    <div class="item"><span class="name">كريب براوني</span> <span class="price">5000</span></div>
+    <div class="item"><span class="name">سوشي كريب</span> <span class="price">6500</span></div>
+    <div class="item"><span class="name">كوكيز</span> <span class="price">2000</span></div>
+    <div class="item"><span class="name"> سوتلاج</span> <span class="price">2500</span></div>
+    <div class="item"><span class="name"> تراليجة</span> <span class="price">3000</span></div>
+    <div class="item"><span class="name"> كرواسون بلجيكي</span> <span class="price">4000</span></div>
+    <div class="item"><span class="name"> كرواسون عادي</span> <span class="price">2500</span></div>
+    <div class="item"><span class="name"> كرواسون جبن</span> <span class="price">2500</span></div>
+    <div class="item"><span class="name"> كرواسون نوتيلا</span> <span class="price">2500</span></div>
+
+  </div>
+
+  <!-- 🍊 العصائر الطبيعية -->
+  <div class="section">
+    <h3>🍊 العصائر الطبيعية</h3>
+    <div class="item"><span class="name">برتقال</span> <span class="price">4000</span></div>
+    <div class="item"><span class="name">حمضيات</span> <span class="price">4000</span></div>
+    <div class="item"><span class="name">ليمون نعناع</span> <span class="price">4000</span></div>
+    <div class="item"><span class="name">أناناس</span> <span class="price">4000</span></div>
+    <div class="item"><span class="name">موز نوتيلا</span> <span class="price">4000</span></div>
+    <div class="item"><span class="name">موز وحليب</span> <span class="price">4000</span></div>
+    <div class="item"><span
+    class="name">كوكتيل</span> <span class="price">5000</span></div>
+    <!-- باقي الأصناف ... -->
+  </div>
+  <div class="section">
+    <h3>فرابية</h3>
+    <div class="item"><span class="name">كلاسيك</span> <span class="price">4000</span></div>
+    <div class="item"><span class="name">كراميل</span> <span class="price">4000</span></div>
+    <div class="item"><span class="name">شكولاتة </span> <span class="price">4000</span></div>
+    
+   
+    <!-- باقي الأصناف ... -->
+  </div>
+
+
+
+  <button class="orderBtn" onclick="showOrder()">🛒 اطلب الآن</button>
+</section>
+
+<section id="order" class="order">
+  <h2>🛒 صفحة الطلب</h2>
+  <input type="text" id="table" placeholder="رقم الطاولة">
+  <h3>اختر الطلب:</h3>
+  <div id="orderList"></div>
+  <textarea id="note" placeholder="أضف ملاحظة للطلب (مثال: بدون سكر)"></textarea>
+  <h3>المجموع الكلي: <span id="total">0</span> دينار</h3>
+  <button class="sendBtn" onclick="sendOrder()">📩 إرسال الطلب</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
